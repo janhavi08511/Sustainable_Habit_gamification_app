@@ -1,0 +1,6 @@
+node_modules
+guidelines
+ATTRIBUTIONS.md
+package-lock.json
+vite.config.js
+dist
